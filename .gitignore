@@ -1,0 +1,14 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# ML model files
+*.pt
+*.onnx
+*.h5
+
+# Python cache
+__pycache__/
+*.pyc
+notepad .gitignore
